@@ -1,0 +1,12 @@
+{
+  "name": "cypress-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress run --browser electron",
+    "open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^14.3.3"
+  }
+}
